@@ -57,52 +57,52 @@ The global HR and payroll software market is valued at approximately **$35B–$4
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Frappe HR (Mobile App & PWA)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (Mobile App & PWA)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   100% open-source HR and payroll software featuring an installable mobile app/PWA for geolocation check-ins, leave approvals, expense claims, income tax slabs, and digital salary slips.
 
-- **[Horilla HR & Horilla Mobile](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR & Horilla Mobile](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-2.1 open-source Django HRMS paired with a native Flutter mobile app supporting mobile attendance punches, face detection, leave approvals, and payroll payslips.
 
-- **[OrangeHRM Open Source](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM Open Source](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HR management platform paired with a React Native mobile client for punch-in/out, leave workflows, and employee records.
 
-- **[Odoo Community Payroll (`OCA/payroll`)](https://github.com/OCA/payroll)** [![GitHub stars](https://img.shields.io/github/stars/OCA/payroll?style=social&color=white)](https://github.com/OCA/payroll/stargazers)  
+- **[Odoo Community Payroll (`OCA/payroll`)](https://github.com/OCA/payroll)** [![GitHub_Stars](https://img.shields.io/github/stars/OCA/payroll?style=social&color=white)](https://github.com/OCA/payroll/stargazers)  
   Modular open-source ERP and HR suite offering mobile-responsive employee self-service portals, attendance check-ins, leave approvals, and localized payroll rules.
 
-- **[OpenHRApp](https://github.com/mimnets/OpenHRApp)** [![GitHub stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
+- **[OpenHRApp](https://github.com/mimnets/OpenHRApp)** [![GitHub_Stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
   Self-hosted React 19, TypeScript, and Supabase HRMS built as an installable PWA on iOS and Android with GPS + biometric attendance and leave management.
 
-- **[HR-Management-Expo-App (`vishal11u/HR-Managment-Expo-App`)](https://github.com/vishal11u/HR-Managment-Expo-App)** [![GitHub stars](https://img.shields.io/github/stars/vishal11u/HR-Managment-Expo-App?style=social&color=white)](https://github.com/vishal11u/HR-Managment-Expo-App/stargazers)  
+- **[HR-Management-Expo-App (`vishal11u/HR-Managment-Expo-App`)](https://github.com/vishal11u/HR-Managment-Expo-App)** [![GitHub_Stars](https://img.shields.io/github/stars/vishal11u/HR-Managment-Expo-App?style=social&color=white)](https://github.com/vishal11u/HR-Managment-Expo-App/stargazers)  
   Mobile HR management app built with React Native, Expo, and Redux providing employee profile management, attendance tracking, and push notifications.
 
-- **[HRMS-Flutter (`MayankChowdhary/HRMS-Flutter`)](https://github.com/MayankChowdhary/HRMS-Flutter)** [![GitHub stars](https://img.shields.io/github/stars/MayankChowdhary/HRMS-Flutter?style=social&color=white)](https://github.com/MayankChowdhary/HRMS-Flutter/stargazers)  
+- **[HRMS-Flutter (`MayankChowdhary/HRMS-Flutter`)](https://github.com/MayankChowdhary/HRMS-Flutter)** [![GitHub_Stars](https://img.shields.io/github/stars/MayankChowdhary/HRMS-Flutter?style=social&color=white)](https://github.com/MayankChowdhary/HRMS-Flutter/stargazers)  
   Cross-platform Flutter mobile HR app featuring geolocated check-in/out, leave balances, attendance analytics charts, reimbursements, and PDF generation.
 
-- **[PayRoll-React-Native (`sunilvijayan7/PayRoll-React-Native`)](https://github.com/sunilvijayan7/PayRoll-React-Native)** [![GitHub stars](https://img.shields.io/github/stars/sunilvijayan7/PayRoll-React-Native?style=social&color=white)](https://github.com/sunilvijayan7/PayRoll-React-Native/stargazers)  
+- **[PayRoll-React-Native (`sunilvijayan7/PayRoll-React-Native`)](https://github.com/sunilvijayan7/PayRoll-React-Native)** [![GitHub_Stars](https://img.shields.io/github/stars/sunilvijayan7/PayRoll-React-Native?style=social&color=white)](https://github.com/sunilvijayan7/PayRoll-React-Native/stargazers)  
   React Native iOS and Android payroll and HR mobile app supporting OTP login, live employee location attendance, regional tax salary calculation, and leave approvals.
 
-- **[Splash-HR (`ahmedsaadawi13/splash-hr`)](https://github.com/ahmedsaadawi13/splash-hr)** [![GitHub stars](https://img.shields.io/github/stars/ahmedsaadawi13/splash-hr?style=social&color=white)](https://github.com/ahmedsaadawi13/splash-hr/stargazers)  
+- **[Splash-HR (`ahmedsaadawi13/splash-hr`)](https://github.com/ahmedsaadawi13/splash-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/ahmedsaadawi13/splash-hr?style=social&color=white)](https://github.com/ahmedsaadawi13/splash-hr/stargazers)  
   Multi-tenant open-source HR and payroll management system built with PHP, MySQL, and REST APIs for mobile and web workforce operations.
 
-- **[JobCore Employee Mobile](https://github.com/JobCore/employee-mobile)** [![GitHub stars](https://img.shields.io/github/stars/JobCore/employee-mobile?style=social&color=white)](https://github.com/JobCore/employee-mobile/stargazers)  
+- **[JobCore Employee Mobile](https://github.com/JobCore/employee-mobile)** [![GitHub_Stars](https://img.shields.io/github/stars/JobCore/employee-mobile?style=social&color=white)](https://github.com/JobCore/employee-mobile/stargazers)  
   React Native mobile application for hourly and shift workers featuring shift invitations, schedule dashboards, clock-ins, and payout tracking.
 
-- **[flutter_pay_roll (`Harshit2756/flutter_pay_roll`)](https://github.com/Harshit2756/flutter_pay_roll)** [![GitHub stars](https://img.shields.io/github/stars/Harshit2756/flutter_pay_roll?style=social&color=white)](https://github.com/Harshit2756/flutter_pay_roll/stargazers)  
+- **[flutter_pay_roll (`Harshit2756/flutter_pay_roll`)](https://github.com/Harshit2756/flutter_pay_roll)** [![GitHub_Stars](https://img.shields.io/github/stars/Harshit2756/flutter_pay_roll?style=social&color=white)](https://github.com/Harshit2756/flutter_pay_roll/stargazers)  
   Open-source Flutter payroll management mobile application designed to calculate salaries, deductions, and bonuses across iOS and Android.
 
-- **[Rajdip1/HRMS](https://github.com/Rajdip1/HRMS)** [![GitHub stars](https://img.shields.io/github/stars/Rajdip1/HRMS?style=social&color=white)](https://github.com/Rajdip1/HRMS/stargazers)  
+- **[Rajdip1/HRMS](https://github.com/Rajdip1/HRMS)** [![GitHub_Stars](https://img.shields.io/github/stars/Rajdip1/HRMS?style=social&color=white)](https://github.com/Rajdip1/HRMS/stargazers)  
   Modern Flutter mobile HRMS combining QR code attendance scanning, GPS geolocation verification, leave requests, and document uploads.
 
-- **[laraveleasyattendance (`easybdit/laraveleasyattendance`)](https://github.com/easybdit/laraveleasyattendance)** [![GitHub stars](https://img.shields.io/github/stars/easybdit/laraveleasyattendance?style=social&color=white)](https://github.com/easybdit/laraveleasyattendance/stargazers)  
+- **[laraveleasyattendance (`easybdit/laraveleasyattendance`)](https://github.com/easybdit/laraveleasyattendance)** [![GitHub_Stars](https://img.shields.io/github/stars/easybdit/laraveleasyattendance?style=social&color=white)](https://github.com/easybdit/laraveleasyattendance/stargazers)  
   Drop-in Laravel HR, ZKTeco biometric sync, shift scheduling, and salary generation package.
 
-- **[Attendance-and-Payroll-Management](https://github.com/aryapatel23/Attendance-and-Payroll-Management)** [![GitHub stars](https://img.shields.io/github/stars/aryapatel23/Attendance-and-Payroll-Management?style=social&color=white)](https://github.com/aryapatel23/Attendance-and-Payroll-Management/stargazers)  
+- **[Attendance-and-Payroll-Management](https://github.com/aryapatel23/Attendance-and-Payroll-Management)** [![GitHub_Stars](https://img.shields.io/github/stars/aryapatel23/Attendance-and-Payroll-Management?style=social&color=white)](https://github.com/aryapatel23/Attendance-and-Payroll-Management/stargazers)  
   Full-stack MERN (React, Node.js, Express, MongoDB) mobile-responsive HR and employee self-service portal generating downloadable PDF salary slips.
 
-- **[siapsen-app (`nurkholiswakhid/siapsen-app`)](https://github.com/nurkholiswakhid/siapsen-app)** [![GitHub stars](https://img.shields.io/github/stars/nurkholiswakhid/siapsen-app?style=social&color=white)](https://github.com/nurkholiswakhid/siapsen-app/stargazers)  
+- **[siapsen-app (`nurkholiswakhid/siapsen-app`)](https://github.com/nurkholiswakhid/siapsen-app)** [![GitHub_Stars](https://img.shields.io/github/stars/nurkholiswakhid/siapsen-app?style=social&color=white)](https://github.com/nurkholiswakhid/siapsen-app/stargazers)  
   Native Kotlin Android employee GPS/camera attendance and leave management app.
 
-- **[Absensi-karyawan (`Seegss/Absensi-karyawan`)](https://github.com/Seegss/Absensi-karyawan)** [![GitHub stars](https://img.shields.io/github/stars/Seegss/Absensi-karyawan?style=social&color=white)](https://github.com/Seegss/Absensi-karyawan/stargazers)  
+- **[Absensi-karyawan (`Seegss/Absensi-karyawan`)](https://github.com/Seegss/Absensi-karyawan)** [![GitHub_Stars](https://img.shields.io/github/stars/Seegss/Absensi-karyawan?style=social&color=white)](https://github.com/Seegss/Absensi-karyawan/stargazers)  
   Flutter and Supabase mobile employee attendance app integrating GPS geofencing and on-device face detection.
 
 **🧩 Frameworks for building custom systems**: Combine **Frappe HR** or **Horilla HR** with **Flutter / Expo (React Native)**, **SQLite / PowerSync** (for offline-first mobile sync), and **PDFKit / Puppeteer** (for encrypted digital payslips) for a complete, self-hosted mobile HR and payroll platform.
